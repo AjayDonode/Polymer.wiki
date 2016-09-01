@@ -1,3 +1,13 @@
 Sample UI for Raspberry PI
 
-![HomeScreen](http://imgur.com/a/XIvPR) 
+Home Screen
+![Home](https://github.com/AjayDonode/Polymer/blob/master/Screen-Shots/Screen%20Shot%202016-08-31%20at%2010.04.25%20PM.png?raw=true)
+
+Menu 
+
+![Menu](https://github.com/AjayDonode/Polymer/blob/master/Screen-Shots/Screen%20Shot%202016-08-31%20at%2010.04.39%20PM.png?raw=true)
+
+
+Calendar
+![Calendar](https://github.com/AjayDonode/Polymer/blob/master/Screen-Shots/Screen%20Shot%202016-08-31%20at%2010.05.27%20PM.png?raw=true
+)
